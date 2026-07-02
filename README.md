@@ -1,8 +1,8 @@
-# 🛡️ Educational SQL Injection Scanner
+#  Educational SQL Injection Scanner
 
 A lightweight, multithreaded Python tool to probe web inputs (URL parameters & HTML forms) for common SQL Injection vulnerabilities (Error-based, Boolean-based, Time-based, UNION-based).
 
-## ⚠️ Legal & Ethical Disclaimer
+##  Legal & Ethical Disclaimer
 This tool is intended strictly for educational purposes and authorized security testing.
 
 Use only on:
@@ -15,7 +15,7 @@ Unauthorized scanning is illegal.
 
 ---
 
-## ✨ Features
+##  Features
 
 - Input discovery from URL parameters and HTML forms
 - Error-based SQLi detection
@@ -37,8 +37,7 @@ pip install -r requirements.txt
 ```
 
 ---
-
-## 🚀 Usage
+##  Usage
 
 ```bash
 python sqli_scanner.py -u "http://localhost/vulnerabilities/sqli/?id=1&Submit=Submit" --cookie "security=low; PHPSESSID=your_session_id" --rate 5 --workers 4
@@ -46,7 +45,7 @@ python sqli_scanner.py -u "http://localhost/vulnerabilities/sqli/?id=1&Submit=Su
 
 ---
 
-## 🧪 DVWA Setup
+##  DVWA Setup
 
 ```bash
 docker run -d -p 80:80 --name dvwa vulnerables/web-dvwa
